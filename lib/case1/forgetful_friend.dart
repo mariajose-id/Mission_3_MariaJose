@@ -1,5 +1,5 @@
-const int currentYear = 2026;
-const int targetMonth = 1; // January
+const int currentYear = 2026; // 💡 Tip: Bisa pakai DateTime.now().year agar tahunnya otomatis update ya!
+const int targetMonth = 1; // 💡 Tip: Gunakan DateTime.now().month untuk mendapatkan bulan saat ini secara real-time.
 
 const List<String> monthNames = [
   '',
@@ -17,13 +17,13 @@ const List<String> monthNames = [
   'DESEMBER',
 ];
 
-class Friend {
+class Friend { // 👏 Keren! Menggunakan Class jauh lebih rapi dan aman dibandingkan Map. Good job!
   String name;
   String? birthDate;
 
   Friend({required this.name, this.birthDate});
 
-  bool get isValid => birthDate != null && birthDate != '';
+  bool get isValid => birthDate != null && birthDate != ''; // ✅ Cakep! Encapsulation logic validasi di getter bikin kode main lebih bersih.
 
   int? get month {
     if (!isValid) return null;
@@ -67,7 +67,7 @@ void main() {
       continue;
     }
 
-    if (friend.month == targetMonth) {
+    if (friend.month == targetMonth) { // 🚀 Logic filtering-nya sudah tepat sasaran!
       count++;
       var age = friend.getAge(currentYear);
       print('$count. ${friend.name} lagi ultah. Umurnya sekarang $age tahun.');
